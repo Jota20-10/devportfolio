@@ -279,6 +279,43 @@ const projects = [
     },
 
 
+    {
+        title: "IT Asset Manager",
+        category: "it",
+        icon: "🖥️",
+        image: "images/it-asset-manager-dashboard.png",
+        status: "development",
+
+        description: {
+            es: "Aplicación full-stack para administrar activos " +
+                "tecnológicos utilizando React, Node.js, Express " +
+                "y PostgreSQL. Permite registrar y gestionar equipos, " +
+                "asignarlos a empleados, registrar devoluciones, " +
+                "consultar historiales y controlar el retiro de " +
+                "dispositivos mediante validaciones en el backend.",
+
+            en: "Full-stack application for managing IT assets " +
+                "using React, Node.js, Express, and PostgreSQL. " +
+                "Supports equipment management, employee assignments, " +
+                "returns, assignment history, and asset retirement " +
+                "with backend business-rule validation."
+        },
+
+        technologies: [
+            "React",
+            "Node.js",
+            "Express",
+            "PostgreSQL",
+            "REST API"
+        ],
+
+        github: "https://github.com/Jota20-10/it-asset-manager",
+        demo: ""
+    },
+
+
+
+
 
 
     {
