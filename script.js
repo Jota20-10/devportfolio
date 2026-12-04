@@ -284,7 +284,7 @@ const projects = [
         category: "it",
         icon: "🖥️",
         image: "images/it-asset-manager-dashboard.png",
-        status: "development",
+        status: "completed",
 
         description: {
             es: "Aplicación full-stack para administrar activos " +
