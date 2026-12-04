@@ -309,8 +309,10 @@ const projects = [
             "REST API"
         ],
 
+
         github: "https://github.com/Jota20-10/it-asset-manager",
-        demo: ""
+        demo: "https://it-asset-manager-app.netlify.app"
+
     },
 
 
